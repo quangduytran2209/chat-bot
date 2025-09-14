@@ -1,0 +1,9 @@
+// .venv\Scripts\activate  
+// deactivate
+
+// => react + vite + taiwind
+// npm create vite@latest frontend
+
+// => docker
+// docker compose build
+// docker compose up -d
